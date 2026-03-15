@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085281382069",
+    "project_id": "minddesk-ai",
+    "storage_bucket": "minddesk-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085281382069:android:45a2176694d07ab30ed8fc",
+        "android_client_info": {
+          "package_name": "com.minddesk.minddesk_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLzkbXZKtjEX2ztTscwKIzl4Xpaw5N0Sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

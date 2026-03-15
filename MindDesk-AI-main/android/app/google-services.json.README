@@ -1,0 +1,53 @@
+// This is a PLACEHOLDER google-services.json file.
+// 
+// HOW TO SET UP FIREBASE:
+// ========================
+// 1. Go to https://console.firebase.google.com/
+// 2. Create a new project called "MindDesk AI"
+// 3. Click "Add app" and choose Android
+// 4. Set package name to:  com.minddesk.minddesk_ai
+// 5. Download the google-services.json file
+// 6. REPLACE this file with the downloaded one
+// 7. Do the same for iOS (GoogleService-Info.plist) if needed
+//
+// FIREBASE SERVICES TO ENABLE:
+// ─────────────────────────────
+// 1. Authentication → Enable "Email/Password" sign-in method
+// 2. Firestore Database → Create in "production mode"
+// 3. Firebase Storage → Set up storage bucket
+//
+// FIRESTORE SECURITY RULES (copy to Firebase console):
+// ─────────────────────────────────────────────────────
+// rules_version = '2';
+// service cloud.firestore {
+//   match /databases/{database}/documents {
+//     // Users can only read/write their own data
+//     match /users/{userId} {
+//       allow read, write: if request.auth != null && request.auth.uid == userId;
+//     }
+//     match /tasks/{taskId} {
+//       allow read, write: if request.auth != null && 
+//                             resource.data.userId == request.auth.uid;
+//       allow create: if request.auth != null && 
+//                        request.resource.data.userId == request.auth.uid;
+//     }
+//     match /notes/{noteId} {
+//       allow read, write: if request.auth != null && 
+//                             resource.data.userId == request.auth.uid;
+//       allow create: if request.auth != null && 
+//                        request.resource.data.userId == request.auth.uid;
+//     }
+//     match /flashcards/{cardId} {
+//       allow read, write: if request.auth != null && 
+//                             resource.data.userId == request.auth.uid;
+//       allow create: if request.auth != null && 
+//                        request.resource.data.userId == request.auth.uid;
+//     }
+//     match /chats/{chatId} {
+//       allow read, write: if request.auth != null && 
+//                             resource.data.userId == request.auth.uid;
+//       allow create: if request.auth != null && 
+//                        request.resource.data.userId == request.auth.uid;
+//     }
+//   }
+// }
